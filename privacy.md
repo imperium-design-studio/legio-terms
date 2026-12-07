@@ -66,6 +66,6 @@ release ships and the "last updated" date will change.
 
 ## Contact
 
-Questions about this policy: [support+legio@imperiumdesign.io](mailto:support+legio@imperiumdesign.io)
+Questions about this policy: [support+legio@imperiumdesign.io](mailto:support+legio@imperiumdesign.io?subject=Legio%20Privacy%20Policy%20Question)
 
 Imperium Design Studio
